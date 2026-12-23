@@ -43,3 +43,7 @@ Code: [`transform-code.js`](transform-code.js)
 - `students_clean.csv`: clean output
 - `transform-code.js`: Code node JavaScript
 - `screenshots/`: workflow canvas and before/after CSVs
+
+## Demo video
+
+[`video/n8n-ETL-Student-Pipeline.mp4`](video/n8n-ETL-Student-Pipeline.mp4): a 42-second walkthrough made from the screenshots (not a live run recording), showing the pipeline from messy input to 50 → 50 → 33 clean output.
